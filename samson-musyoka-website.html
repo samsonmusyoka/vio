@@ -1,0 +1,2295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samson Musyoka | Cloud Engineer & ICT Consultant for SMEs & Startups</title>
+<meta name="description" content="Samson Musyoka is a Cloud Engineer & ICT Consultant helping SMEs and startups migrate to the cloud, automate workflows with n8n, and scale their IT infrastructure. Based in Kenya, serving globally.">
+<meta name="keywords" content="cloud migration Kenya, ICT consultant SMEs, n8n automation, AWS consultant Kenya, IT infrastructure consultant, cloud engineer Nairobi, digital transformation startups">
+<meta name="author" content="Samson Musyoka">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Samson Musyoka | Cloud Engineer & ICT Consultant">
+<meta property="og:description" content="Helping SMEs & Startups Migrate, Automate & Scale with cloud engineering and IT consulting expertise.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samsonmusyoka.com">
+<link rel="canonical" href="https://samsonmusyoka.com">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Samson Musyoka",
+  "jobTitle": "Cloud Engineer & ICT Consultant",
+  "description": "Cloud migration specialist, IT infrastructure expert, and n8n automation consultant helping SMEs and startups scale their technology.",
+  "url": "https://samsonmusyoka.com",
+  "telephone": "+254705862683",
+  "address": {"@type": "PostalAddress", "addressLocality": "Nairobi", "addressCountry": "KE"},
+  "sameAs": ["https://www.linkedin.com/in/samson-musyoka-3772a8354/", "https://x.com/skmusyoka_"],
+  "knowsAbout": ["Cloud Migration", "AWS", "n8n Automation", "IT Infrastructure", "ICT Consulting", "Software Development", "Digital Transformation"],
+  "offers": {"@type": "Service", "serviceType": "Cloud Engineering and ICT Consulting", "areaServed": "Worldwide"}
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800;900&family=Barlow:wght@300;400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================
+   DESIGN SYSTEM — Precision Tech Aesthetic
+   Sharp geometry + electric blue on deep carbon
+   ========================================= */
+
+:root {
+  --carbon:     #080c12;
+  --carbon-2:   #0c1118;
+  --carbon-3:   #111923;
+  --steel:      #1a2535;
+  --steel-2:    #243044;
+  --wire:       rgba(255,255,255,0.06);
+  --wire-hi:    rgba(255,255,255,0.11);
+  --electric:   #0af;
+  --electric-2: #00d4ff;
+  --electric-dim: rgba(0,170,255,0.12);
+  --electric-glow: rgba(0,170,255,0.22);
+  --volt:       #e8ff00;
+  --volt-dim:   rgba(232,255,0,0.1);
+  --emerald:    #00ffa3;
+  --text:       #d8e8f8;
+  --text-mid:   #6a8aaa;
+  --text-dim:   #334455;
+  --white:      #ffffff;
+  --danger:     #ff4466;
+
+  --ff-head:  'Barlow Condensed', sans-serif;
+  --ff-body:  'Barlow', sans-serif;
+  --ff-mono:  'Share Tech Mono', monospace;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+}
+
+/* =========================================
+   RESET
+   ========================================= */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--ff-body);
+  background: var(--carbon);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  cursor: none;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+button { cursor: none; border: none; background: none; font-family: inherit; color: inherit; }
+ul, ol { list-style: none; }
+input, textarea, select { font-family: inherit; cursor: none; }
+
+/* =========================================
+   CUSTOM CURSOR
+   ========================================= */
+.cursor {
+  position: fixed;
+  width: 10px; height: 10px;
+  background: var(--electric);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s, height 0.2s, opacity 0.2s;
+  mix-blend-mode: screen;
+}
+.cursor-ring {
+  position: fixed;
+  width: 36px; height: 36px;
+  border: 1px solid rgba(0,170,255,0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: all 0.12s var(--ease-out);
+}
+.cursor.hovering { width: 20px; height: 20px; background: var(--volt); }
+.cursor-ring.hovering { width: 56px; height: 56px; border-color: var(--volt); opacity: 0.6; }
+
+/* =========================================
+   SCROLLBAR
+   ========================================= */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: var(--carbon); }
+::-webkit-scrollbar-thumb { background: var(--electric); }
+
+/* =========================================
+   UTILITY
+   ========================================= */
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 2.5rem; }
+.mono { font-family: var(--ff-mono); }
+.electric { color: var(--electric); }
+.volt { color: var(--volt); }
+.emerald { color: var(--emerald); }
+
+/* Section anatomy */
+.section { padding: 120px 0; position: relative; }
+.section-alt { background: var(--carbon-2); }
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--ff-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--electric);
+  margin-bottom: 1.4rem;
+}
+.label::before { content: '['; opacity: 0.5; }
+.label::after  { content: ']'; opacity: 0.5; }
+
+.headline {
+  font-family: var(--ff-head);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.01em;
+  color: var(--white);
+  text-transform: uppercase;
+}
+.subtext {
+  font-family: var(--ff-body);
+  font-weight: 300;
+  color: var(--text-mid);
+  line-height: 1.75;
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--ff-head);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.9rem 2rem;
+  border-radius: 0;
+  transition: all 0.25s var(--ease-out);
+  position: relative;
+  overflow: hidden;
+  cursor: none;
+}
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--electric);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s var(--ease-out);
+  z-index: 0;
+}
+.btn > * { position: relative; z-index: 1; }
+.btn-primary {
+  background: var(--electric);
+  color: var(--carbon);
+  border: 1px solid var(--electric);
+}
+.btn-primary::before { background: var(--electric-2); transform-origin: right; }
+.btn-primary:hover::before { transform: scaleX(1); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(0,170,255,0.35); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--wire-hi);
+}
+.btn-ghost::before { background: var(--wire-hi); }
+.btn-ghost:hover::before { transform: scaleX(1); }
+.btn-ghost:hover { color: var(--white); border-color: transparent; }
+
+.btn-sm { font-size: 0.8rem; padding: 0.65rem 1.4rem; }
+.btn-lg { font-size: 1.1rem; padding: 1.1rem 2.6rem; }
+
+/* Chevron icon */
+.chevron {
+  width: 16px; height: 16px;
+  transition: transform 0.25s;
+}
+.btn:hover .chevron { transform: translateX(4px); }
+
+/* =========================================
+   NAVBAR
+   ========================================= */
+#nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 500;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  padding: 0 2.5rem;
+  justify-content: space-between;
+  transition: all 0.4s var(--ease-out);
+  border-bottom: 1px solid transparent;
+}
+#nav.scrolled {
+  background: rgba(8, 12, 18, 0.95);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-color: var(--wire);
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--ff-head);
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--white);
+}
+.nav-logo-mark {
+  width: 38px; height: 38px;
+  background: var(--electric);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  display: grid;
+  place-items: center;
+  font-size: 0.85rem;
+  font-weight: 900;
+  color: var(--carbon);
+  flex-shrink: 0;
+}
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.nav-link {
+  font-family: var(--ff-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+  padding: 0.5rem 1rem;
+  transition: color 0.2s;
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 1rem; right: 1rem;
+  height: 1px;
+  background: var(--electric);
+  transform: scaleX(0);
+  transition: transform 0.25s;
+}
+.nav-link:hover, .nav-link.active { color: var(--white); }
+.nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+
+.nav-right { display: flex; align-items: center; gap: 1rem; }
+.nav-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--ff-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  color: var(--emerald);
+}
+.status-dot {
+  width: 6px; height: 6px;
+  background: var(--emerald);
+  border-radius: 50%;
+  animation: blink 2s infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+/* Hamburger */
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  padding: 4px;
+}
+.burger span {
+  display: block;
+  width: 24px; height: 1.5px;
+  background: var(--text);
+  transition: all 0.3s;
+}
+.burger.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.burger.open span:nth-child(2) { opacity: 0; width: 0; }
+.burger.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+/* Mobile nav */
+.mobile-nav {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--carbon);
+  z-index: 490;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.mobile-nav.open { display: flex; }
+.mobile-nav-link {
+  font-family: var(--ff-head);
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+  transition: color 0.2s;
+  padding: 0.3rem 1rem;
+}
+.mobile-nav-link:hover { color: var(--electric); }
+.mobile-nav .btn { margin-top: 1.5rem; }
+
+/* =========================================
+   HERO
+   ========================================= */
+#hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding-top: 68px;
+}
+
+/* Animated circuit grid */
+.hero-canvas {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.hero-canvas::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,170,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,170,255,0.035) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+.hero-canvas::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 70% at 75% 35%, rgba(0,170,255,0.1) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 50% at 25% 75%, rgba(232,255,0,0.04) 0%, transparent 60%),
+    linear-gradient(180deg, transparent 0%, var(--carbon) 100%);
+}
+
+/* Floating data nodes */
+.node {
+  position: absolute;
+  width: 6px; height: 6px;
+  background: var(--electric);
+  border-radius: 50%;
+  animation: floatNode linear infinite;
+  opacity: 0;
+}
+@keyframes floatNode {
+  0%   { transform: translateY(0) scale(1); opacity: 0; }
+  10%  { opacity: 0.8; }
+  90%  { opacity: 0.6; }
+  100% { transform: translateY(-100vh) scale(0.5); opacity: 0; }
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* Big decorative number */
+.hero-bg-num {
+  position: absolute;
+  right: -2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--ff-head);
+  font-size: clamp(200px, 28vw, 420px);
+  font-weight: 900;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(0,170,255,0.06);
+  letter-spacing: -0.05em;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+}
+
+.hero-label { margin-bottom: 2rem; }
+.hero-h1 {
+  font-size: clamp(3.5rem, 9vw, 9rem);
+  font-weight: 900;
+  line-height: 0.88;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  margin-bottom: 2.5rem;
+}
+.hero-h1 .line-1 { display: block; color: var(--white); }
+.hero-h1 .line-2 { display: block; color: var(--electric); }
+.hero-h1 .line-3 { display: block; color: var(--white); }
+
+/* Horizontal rule */
+.h-rule {
+  height: 1px;
+  background: linear-gradient(to right, var(--electric) 0%, transparent 60%);
+  margin: 2.5rem 0;
+  max-width: 480px;
+}
+
+.hero-sub {
+  font-size: 1rem;
+  max-width: 480px;
+  margin-bottom: 2.5rem;
+}
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+/* Hero stat strip */
+.hero-stats {
+  position: absolute;
+  right: 2.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.hero-stat {
+  text-align: right;
+  position: relative;
+}
+.hero-stat::before {
+  content: '';
+  position: absolute;
+  right: -1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent, var(--electric), transparent);
+}
+.stat-n {
+  font-family: var(--ff-head);
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--white);
+  letter-spacing: -0.03em;
+}
+.stat-n span { color: var(--electric); }
+.stat-t {
+  font-family: var(--ff-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  color: var(--text-mid);
+  text-transform: uppercase;
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-family: var(--ff-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
+.scroll-line {
+  width: 40px;
+  height: 1px;
+  background: var(--electric);
+  position: relative;
+  overflow: hidden;
+}
+.scroll-line::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--white);
+  animation: scanLine 2s linear infinite;
+}
+@keyframes scanLine {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* =========================================
+   SERVICES
+   ========================================= */
+#services { background: var(--carbon); }
+.services-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: end;
+  margin-bottom: 4rem;
+}
+.services-header .section-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1px;
+  background: var(--wire);
+  border: 1px solid var(--wire);
+}
+.svc-card {
+  background: var(--carbon);
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.35s;
+  display: flex;
+  flex-direction: column;
+}
+.svc-card:hover { background: var(--carbon-3); }
+
+/* Card span patterns */
+.svc-card:nth-child(1) { grid-column: span 4; }
+.svc-card:nth-child(2) { grid-column: span 4; }
+.svc-card:nth-child(3) { grid-column: span 4; }
+.svc-card:nth-child(4) { grid-column: span 6; }
+.svc-card:nth-child(5) { grid-column: span 6; }
+
+.svc-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(to right, var(--electric), transparent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s var(--ease-out);
+}
+.svc-card:hover::before { transform: scaleX(1); }
+
+.svc-num {
+  font-family: var(--ff-mono);
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  letter-spacing: 0.1em;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.svc-num::after {
+  content: '';
+  flex: 1;
+  max-width: 60px;
+  height: 1px;
+  background: var(--wire-hi);
+}
+.svc-icon {
+  width: 52px; height: 52px;
+  border: 1px solid var(--wire-hi);
+  display: grid;
+  place-items: center;
+  color: var(--electric);
+  margin-bottom: 1.5rem;
+  transition: all 0.35s;
+  position: relative;
+}
+.svc-card:hover .svc-icon {
+  background: var(--electric-dim);
+  border-color: var(--electric);
+  box-shadow: 0 0 20px var(--electric-glow);
+}
+.svc-title {
+  font-family: var(--ff-head);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: 0.6rem;
+}
+.svc-problem-label {
+  font-family: var(--ff-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: var(--danger);
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+.svc-text {
+  font-size: 0.88rem;
+  color: var(--text-mid);
+  font-weight: 300;
+  line-height: 1.7;
+  flex: 1;
+}
+.svc-items {
+  margin: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.svc-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.84rem;
+  color: var(--text-mid);
+  font-weight: 300;
+}
+.svc-item-dot {
+  width: 4px; height: 4px;
+  background: var(--electric);
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 0.5em;
+}
+.svc-outcome {
+  margin-top: 1rem;
+  padding: 0.65rem 0.9rem;
+  border-left: 2px solid var(--emerald);
+  background: rgba(0,255,163,0.05);
+  font-size: 0.8rem;
+  color: var(--emerald);
+  font-family: var(--ff-mono);
+  letter-spacing: 0.03em;
+}
+.svc-cta {
+  margin-top: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--ff-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--electric);
+  transition: gap 0.2s;
+}
+.svc-card:hover .svc-cta { gap: 0.65rem; }
+
+/* =========================================
+   ABOUT
+   ========================================= */
+#about { background: var(--carbon-2); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+/* Visual side */
+.about-visual { position: relative; }
+.about-frame {
+  width: 100%; max-width: 420px;
+  aspect-ratio: 3/4;
+  border: 1px solid var(--wire-hi);
+  background: var(--carbon-3);
+  position: relative;
+  overflow: hidden;
+}
+.about-frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(0,170,255,0.08) 0%, transparent 50%),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 20px,
+      rgba(0,170,255,0.02) 20px,
+      rgba(0,170,255,0.02) 21px
+    );
+}
+.about-initials {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ff-head);
+  font-size: clamp(5rem, 14vw, 10rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(0,170,255,0.2);
+  text-transform: uppercase;
+  user-select: none;
+}
+.about-badge {
+  position: absolute;
+  bottom: -1px; left: -1px;
+  background: var(--electric);
+  padding: 1rem 1.5rem;
+}
+.about-badge-t {
+  font-family: var(--ff-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  color: rgba(0,0,0,0.6);
+  text-transform: uppercase;
+  margin-bottom: 0.2rem;
+}
+.about-badge-v {
+  font-family: var(--ff-head);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--carbon);
+  text-transform: uppercase;
+}
+.about-deco-br {
+  position: absolute;
+  top: -10px; right: -10px;
+  width: 50px; height: 50px;
+  border-top: 2px solid var(--electric);
+  border-right: 2px solid var(--electric);
+}
+.about-deco-bl {
+  position: absolute;
+  bottom: 0; right: -1.5rem;
+}
+.about-cert-card {
+  background: var(--steel);
+  border: 1px solid var(--wire-hi);
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.cert-dot {
+  width: 8px; height: 8px;
+  background: var(--electric);
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 8px var(--electric);
+}
+.cert-t { font-family: var(--ff-mono); font-size: 0.62rem; color: var(--text-dim); letter-spacing: 0.08em; }
+.cert-v { font-size: 0.88rem; font-weight: 600; color: var(--text); }
+
+/* Text side */
+.about-text .headline { font-size: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: 1.5rem; }
+.about-text p { margin-bottom: 1.2rem; font-size: 0.95rem; font-weight: 300; line-height: 1.8; }
+.about-text p strong { color: var(--white); font-weight: 600; }
+.about-skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--wire);
+  border: 1px solid var(--wire);
+  margin-top: 2rem;
+}
+.skill-cell {
+  background: var(--carbon-2);
+  padding: 0.9rem 1.1rem;
+  font-family: var(--ff-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--text-mid);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.2s, background 0.2s;
+}
+.skill-cell:hover { background: var(--carbon-3); color: var(--electric); }
+.skill-cell::before {
+  content: '';
+  width: 3px; height: 3px;
+  background: var(--electric);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* =========================================
+   WHY CHOOSE
+   ========================================= */
+#why { background: var(--carbon); }
+.why-layout {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 5rem;
+  align-items: start;
+}
+.why-left .headline { font-size: clamp(2.8rem, 5vw, 5rem); margin-bottom: 1.5rem; }
+.why-right {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--wire);
+  border: 1px solid var(--wire);
+}
+.why-card {
+  background: var(--carbon);
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s;
+}
+.why-card:hover { background: var(--carbon-3); }
+.why-card::after {
+  content: attr(data-n);
+  position: absolute;
+  bottom: 1rem; right: 1.5rem;
+  font-family: var(--ff-head);
+  font-size: 4rem;
+  font-weight: 900;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--wire-hi);
+  line-height: 1;
+  pointer-events: none;
+}
+.why-icon {
+  width: 44px; height: 44px;
+  border: 1px solid var(--wire-hi);
+  display: grid;
+  place-items: center;
+  color: var(--electric);
+  margin-bottom: 1.2rem;
+  transition: all 0.3s;
+}
+.why-card:hover .why-icon {
+  border-color: var(--electric);
+  background: var(--electric-dim);
+  box-shadow: 0 0 16px var(--electric-glow);
+}
+.why-title {
+  font-family: var(--ff-head);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: 0.6rem;
+}
+.why-text { font-size: 0.85rem; color: var(--text-mid); font-weight: 300; line-height: 1.7; }
+
+/* =========================================
+   PROCESS
+   ========================================= */
+#process { background: var(--carbon-2); }
+.process-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 3rem;
+  margin-bottom: 5rem;
+}
+.process-track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  position: relative;
+}
+
+/* Connecting line */
+.process-track::before {
+  content: '';
+  position: absolute;
+  top: 36px;
+  left: calc(12.5% + 30px);
+  right: calc(12.5% + 30px);
+  height: 1px;
+  background: linear-gradient(to right, var(--electric), transparent);
+}
+
+.process-step {
+  padding: 0 1rem;
+  position: relative;
+}
+.step-top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.step-num-wrap {
+  width: 72px; height: 72px;
+  border: 1px solid var(--wire-hi);
+  background: var(--carbon);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  transition: all 0.35s;
+}
+.process-step:hover .step-num-wrap {
+  border-color: var(--electric);
+  background: var(--electric-dim);
+  box-shadow: 0 0 30px var(--electric-glow);
+}
+.step-num {
+  font-family: var(--ff-head);
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--electric);
+  letter-spacing: -0.02em;
+}
+.step-title {
+  font-family: var(--ff-head);
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--white);
+}
+.step-text { font-size: 0.85rem; color: var(--text-mid); font-weight: 300; line-height: 1.7; }
+
+/* =========================================
+   TESTIMONIALS
+   ========================================= */
+#testimonials { background: var(--carbon); }
+.testi-header { margin-bottom: 4rem; }
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--wire);
+  border: 1px solid var(--wire);
+}
+.testi-card {
+  background: var(--carbon);
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s;
+}
+.testi-card:hover { background: var(--carbon-3); }
+.testi-quote {
+  position: absolute;
+  top: 1.5rem; right: 1.5rem;
+  font-family: var(--ff-head);
+  font-size: 6rem;
+  font-weight: 900;
+  color: var(--electric);
+  opacity: 0.07;
+  line-height: 1;
+}
+.testi-stars {
+  display: flex;
+  gap: 0.3rem;
+  margin-bottom: 1.2rem;
+}
+.star { color: var(--volt); font-size: 0.9rem; }
+.testi-text {
+  font-size: 0.9rem;
+  color: var(--text-mid);
+  font-weight: 300;
+  line-height: 1.75;
+  font-style: italic;
+  margin-bottom: 2rem;
+}
+.testi-author { display: flex; align-items: center; gap: 0.9rem; }
+.testi-avatar {
+  width: 44px; height: 44px;
+  background: var(--electric);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  display: grid;
+  place-items: center;
+  font-family: var(--ff-head);
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--carbon);
+}
+.testi-name { font-size: 0.9rem; font-weight: 600; color: var(--white); }
+.testi-role { font-family: var(--ff-mono); font-size: 0.65rem; color: var(--text-dim); letter-spacing: 0.06em; }
+
+/* =========================================
+   BLOG
+   ========================================= */
+#blog { background: var(--carbon-2); }
+.blog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 4rem;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--wire);
+  border: 1px solid var(--wire);
+}
+.blog-card {
+  background: var(--carbon-2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: background 0.3s;
+  position: relative;
+}
+.blog-card:hover { background: var(--carbon-3); }
+.blog-img {
+  height: 180px;
+  background: var(--steel);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.blog-img-gfx {
+  width: 100%; height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.blog-img-gfx-1 {
+  background:
+    linear-gradient(135deg, rgba(0,170,255,0.15) 0%, transparent 60%),
+    repeating-linear-gradient(0deg, transparent, transparent 15px, rgba(0,170,255,0.04) 15px, rgba(0,170,255,0.04) 16px);
+}
+.blog-img-gfx-2 {
+  background:
+    linear-gradient(225deg, rgba(232,255,0,0.12) 0%, transparent 60%),
+    repeating-linear-gradient(90deg, transparent, transparent 15px, rgba(232,255,0,0.03) 15px, rgba(232,255,0,0.03) 16px);
+}
+.blog-img-gfx-3 {
+  background:
+    linear-gradient(45deg, rgba(0,255,163,0.1) 0%, transparent 60%),
+    repeating-linear-gradient(-45deg, transparent, transparent 15px, rgba(0,255,163,0.03) 15px, rgba(0,255,163,0.03) 16px);
+}
+.blog-img-icon { position: relative; z-index: 1; opacity: 0.4; }
+.blog-body { padding: 2rem; flex: 1; display: flex; flex-direction: column; }
+.blog-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+.blog-cat {
+  font-family: var(--ff-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--electric);
+}
+.blog-date {
+  font-family: var(--ff-mono);
+  font-size: 0.62rem;
+  color: var(--text-dim);
+  letter-spacing: 0.06em;
+}
+.blog-title {
+  font-family: var(--ff-head);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 0.8rem;
+}
+.blog-excerpt { font-size: 0.85rem; color: var(--text-mid); font-weight: 300; line-height: 1.7; flex: 1; }
+.blog-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1.2rem;
+  margin-top: 1.2rem;
+  border-top: 1px solid var(--wire);
+}
+.blog-read {
+  font-family: var(--ff-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--electric);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: gap 0.2s;
+}
+.blog-card:hover .blog-read { gap: 0.65rem; }
+.blog-readtime { font-family: var(--ff-mono); font-size: 0.62rem; color: var(--text-dim); }
+
+/* =========================================
+   CTA BAND
+   ========================================= */
+.cta-band {
+  padding: 100px 0;
+  background: var(--carbon);
+  position: relative;
+  overflow: hidden;
+}
+.cta-band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(0,170,255,0.08) 0%, transparent 50%),
+    repeating-linear-gradient(90deg, transparent, transparent 100px, rgba(0,170,255,0.02) 100px, rgba(0,170,255,0.02) 101px),
+    repeating-linear-gradient(0deg, transparent, transparent 100px, rgba(0,170,255,0.02) 100px, rgba(0,170,255,0.02) 101px);
+}
+.cta-band .wrap { position: relative; z-index: 1; text-align: center; }
+.cta-band .headline { font-size: clamp(2.5rem, 7vw, 7rem); margin-bottom: 1.5rem; }
+.cta-band .subtext { font-size: 1rem; max-width: 520px; margin: 0 auto 3rem; }
+.cta-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+/* =========================================
+   CONTACT
+   ========================================= */
+#contact { background: var(--carbon-2); }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 6rem;
+  align-items: start;
+}
+.contact-left .headline { font-size: clamp(2.5rem, 4.5vw, 4.5rem); margin-bottom: 1.5rem; }
+.contact-left .subtext { margin-bottom: 3rem; }
+
+.contact-method {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--wire);
+}
+.contact-method:last-of-type { border-bottom: 1px solid var(--wire); }
+.c-icon {
+  width: 42px; height: 42px;
+  border: 1px solid var(--wire-hi);
+  display: grid;
+  place-items: center;
+  color: var(--electric);
+  flex-shrink: 0;
+}
+.c-label { font-family: var(--ff-mono); font-size: 0.62rem; color: var(--text-dim); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.25rem; }
+.c-val { font-size: 0.9rem; color: var(--text-mid); }
+.c-val a { transition: color 0.2s; }
+.c-val a:hover { color: var(--electric); }
+
+/* Form */
+.form-box {
+  background: var(--carbon);
+  border: 1px solid var(--wire-hi);
+  padding: 3rem;
+  position: relative;
+}
+.form-box::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(to right, var(--electric), var(--electric-2), transparent);
+}
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-group { margin-bottom: 1.2rem; }
+.form-label {
+  display: block;
+  font-family: var(--ff-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 0.5rem;
+}
+.form-input {
+  width: 100%;
+  background: var(--carbon-3);
+  border: 1px solid var(--wire-hi);
+  padding: 0.8rem 1rem;
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 300;
+  outline: none;
+  transition: border-color 0.25s, box-shadow 0.25s;
+  border-radius: 0;
+  resize: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.form-input:focus {
+  border-color: var(--electric);
+  box-shadow: 0 0 0 2px rgba(0,170,255,0.1), inset 0 0 20px rgba(0,170,255,0.04);
+}
+.form-input.error { border-color: var(--danger); }
+.form-input::placeholder { color: var(--text-dim); }
+.form-error { font-family: var(--ff-mono); font-size: 0.62rem; color: var(--danger); margin-top: 0.35rem; display: block; min-height: 1em; }
+
+/* Select arrow */
+select.form-input {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%23334455' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.5rem;
+}
+
+.form-submit {
+  width: 100%;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+.form-success {
+  display: none;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+.success-icon {
+  width: 64px; height: 64px;
+  border: 2px solid var(--emerald);
+  display: grid;
+  place-items: center;
+  margin: 0 auto 1.5rem;
+  color: var(--emerald);
+}
+.form-success h3 { font-family: var(--ff-head); font-size: 1.5rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.5rem; }
+.form-success p { color: var(--text-mid); font-size: 0.9rem; font-weight: 300; margin-bottom: 2rem; }
+
+/* =========================================
+   FOOTER
+   ========================================= */
+footer {
+  background: var(--carbon);
+  border-top: 1px solid var(--wire);
+  padding: 4rem 0 2rem;
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+.footer-brand-name {
+  display: flex; align-items: center; gap: 0.75rem;
+  font-family: var(--ff-head); font-size: 1rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--white);
+  margin-bottom: 1rem;
+}
+.footer-desc { font-size: 0.84rem; color: var(--text-dim); font-weight: 300; line-height: 1.75; max-width: 280px; margin-bottom: 1.5rem; }
+.footer-socials { display: flex; gap: 0.6rem; }
+.soc-btn {
+  width: 38px; height: 38px;
+  border: 1px solid var(--wire-hi);
+  display: grid; place-items: center;
+  color: var(--text-mid);
+  transition: all 0.25s;
+}
+.soc-btn:hover { border-color: var(--electric); color: var(--electric); background: var(--electric-dim); }
+.foot-col h4 { font-family: var(--ff-mono); font-size: 0.62rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 1.2rem; }
+.foot-link { display: block; font-size: 0.85rem; color: var(--text-mid); font-weight: 300; margin-bottom: 0.65rem; transition: color 0.2s; }
+.foot-link:hover { color: var(--electric); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+  border-top: 1px solid var(--wire); padding-top: 1.5rem;
+}
+.footer-copy { font-family: var(--ff-mono); font-size: 0.65rem; color: var(--text-dim); letter-spacing: 0.08em; }
+
+/* =========================================
+   SCROLL REVEALS
+   ========================================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+.reveal.up { opacity: 1; transform: translateY(0); }
+.reveal-left { opacity: 0; transform: translateX(-32px); transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out); }
+.reveal-left.up { opacity: 1; transform: translateX(0); }
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+.delay-5 { transition-delay: 0.5s; }
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media (max-width: 1080px) {
+  .hero-stats { display: none; }
+  .services-grid .svc-card:nth-child(1),
+  .services-grid .svc-card:nth-child(2),
+  .services-grid .svc-card:nth-child(3),
+  .services-grid .svc-card:nth-child(4),
+  .services-grid .svc-card:nth-child(5) { grid-column: span 6; }
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .about-visual { max-width: 400px; }
+  .why-layout { grid-template-columns: 1fr; gap: 3rem; }
+  .process-track { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+  .process-track::before { display: none; }
+  .testi-grid { grid-template-columns: 1fr 1fr; }
+  .blog-grid { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .services-header { grid-template-columns: 1fr; }
+  .process-head { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  body { cursor: auto; }
+  .cursor, .cursor-ring { display: none; }
+  .nav-center { display: none; }
+  .nav-right .btn-sm { display: none; }
+  .burger { display: flex; }
+  .section { padding: 80px 0; }
+  .hero-bg-num { display: none; }
+  .services-grid .svc-card { grid-column: span 12 !important; }
+  .testi-grid { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .process-track { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; }
+  .why-right { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .form-box { padding: 2rem 1.5rem; }
+  .cta-band .headline { font-size: 2.5rem; }
+}
+@media (max-width: 480px) {
+  .wrap { padding: 0 1.25rem; }
+  .hero-h1 { font-size: 3rem; }
+  .hero-actions { flex-direction: column; }
+  .btn-lg { justify-content: center; }
+  .cta-actions { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- =======================================
+     NAV
+     ======================================= -->
+<header>
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <a href="/" class="nav-logo" aria-label="Samson Musyoka – Home">
+      <div class="nav-logo-mark" aria-hidden="true">SM</div>
+      Samson Musyoka
+    </a>
+
+    <div class="nav-center">
+      <a href="#about"        class="nav-link">About</a>
+      <a href="#services"     class="nav-link">Services</a>
+      <a href="#process"      class="nav-link">Process</a>
+      <a href="#testimonials" class="nav-link">Clients</a>
+      <a href="#blog"         class="nav-link">Blog</a>
+    </div>
+
+    <div class="nav-right">
+      <div class="nav-status" aria-label="Availability status: Available">
+        <span class="status-dot" aria-hidden="true"></span>
+        Available
+      </div>
+      <a href="#contact" class="btn btn-primary btn-sm">
+        <span>Get in Touch</span>
+        <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+      <button class="burger" id="burger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" aria-hidden="true">
+  <a href="#about"        class="mobile-nav-link" onclick="closeMobile()">About</a>
+  <a href="#services"     class="mobile-nav-link" onclick="closeMobile()">Services</a>
+  <a href="#process"      class="mobile-nav-link" onclick="closeMobile()">Process</a>
+  <a href="#testimonials" class="mobile-nav-link" onclick="closeMobile()">Clients</a>
+  <a href="#blog"         class="mobile-nav-link" onclick="closeMobile()">Blog</a>
+  <a href="#contact" class="btn btn-primary" onclick="closeMobile()">
+    <span>Request Consultation</span>
+    <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+  </a>
+</nav>
+
+<main>
+<!-- =======================================
+     HERO
+     ======================================= -->
+<section id="hero" aria-label="Hero — Samson Musyoka Cloud Engineer and ICT Consultant">
+  <div class="hero-canvas" aria-hidden="true">
+    <!-- Floating particles injected via JS -->
+  </div>
+  <div class="hero-bg-num" aria-hidden="true">01</div>
+
+  <div class="hero-inner wrap">
+    <div class="hero-label reveal">
+      <span class="label">Cloud Engineer &amp; ICT Consultant</span>
+    </div>
+    <h1 class="hero-h1">
+      <span class="line-1 reveal delay-1">Helping SMEs &amp;</span>
+      <span class="line-2 reveal delay-2">Startups</span>
+      <span class="line-3 reveal delay-3">Migrate, Automate &amp; Scale</span>
+    </h1>
+    <div class="h-rule reveal delay-3" aria-hidden="true"></div>
+    <p class="hero-sub subtext reveal delay-4">
+      Cloud Engineer &amp; ICT Consultant specializing in cloud migration, IT infrastructure, and business automation — delivering enterprise-grade solutions built for growing businesses.
+    </p>
+    <div class="hero-actions reveal delay-5">
+      <a href="#contact" class="btn btn-primary btn-lg">
+        <span>Request Consultation</span>
+        <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+      <a href="#services" class="btn btn-ghost btn-lg">
+        <span>View Services</span>
+        <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats" aria-label="Key credentials" role="list">
+    <div class="hero-stat" role="listitem">
+      <div class="stat-n">50<span>+</span></div>
+      <div class="stat-t">Projects Delivered</div>
+    </div>
+    <div class="hero-stat" role="listitem">
+      <div class="stat-n">AWS</div>
+      <div class="stat-t">Solutions Architect</div>
+    </div>
+    <div class="hero-stat" role="listitem">
+      <div class="stat-n">n8n</div>
+      <div class="stat-t">Certified Expert</div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="scroll-line"></div>
+    Scroll to explore
+  </div>
+</section>
+
+<!-- =======================================
+     SERVICES
+     ======================================= -->
+<section id="services" class="section" aria-labelledby="services-heading">
+  <div class="wrap">
+    <div class="services-header">
+      <div>
+        <div class="label reveal">What I Do</div>
+        <h2 id="services-heading" class="headline reveal delay-1" style="font-size:clamp(3rem,6vw,6rem)">
+          Services Built<br>to Grow<br>Your Business
+        </h2>
+      </div>
+      <div class="section-right reveal delay-2">
+        <p class="subtext" style="margin-bottom:2rem">Every service is engineered around a specific business problem — with a clear solution, defined outcomes, and measurable impact for SMEs and startups.</p>
+        <a href="#contact" class="btn btn-ghost">
+          <span>Discuss Your Needs</span>
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="services-grid reveal">
+      <!-- Cloud Migration -->
+      <article class="svc-card">
+        <div class="svc-num">01 <span style="font-size:0.7em;color:var(--electric)">Cloud Migration</span></div>
+        <div class="svc-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+        </div>
+        <h3 class="svc-title">Cloud Migration Services</h3>
+        <div class="svc-problem-label">The Problem</div>
+        <p class="svc-text">On-premise infrastructure is costly, brittle, and limits your ability to scale. Aging systems create technical debt that holds your business back.</p>
+        <div class="svc-items" role="list">
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>On-premise to cloud migration</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Infrastructure modernization</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Testing &amp; troubleshooting</span>
+        </div>
+        <div class="svc-outcome">→ 40–70% reduction in infrastructure costs</div>
+        <a href="#contact" class="svc-cta" aria-label="Start your cloud migration">
+          Start Migration
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </article>
+
+      <!-- ICT Consulting -->
+      <article class="svc-card">
+        <div class="svc-num">02 <span style="font-size:0.7em;color:var(--electric)">ICT Consulting</span></div>
+        <div class="svc-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3 class="svc-title">ICT Consulting</h3>
+        <div class="svc-problem-label">The Problem</div>
+        <p class="svc-text">Without a clear IT strategy, businesses overspend on the wrong tools, build technical debt, and fail to leverage technology as a competitive advantage.</p>
+        <div class="svc-items" role="list">
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Systems optimization &amp; audit</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Technology assessment</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Digital transformation strategy</span>
+        </div>
+        <div class="svc-outcome">→ Clear technology roadmap aligned to growth</div>
+        <a href="#contact" class="svc-cta" aria-label="Book an ICT consulting session">
+          Book Consultation
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </article>
+
+      <!-- n8n Automation -->
+      <article class="svc-card">
+        <div class="svc-num">03 <span style="font-size:0.7em;color:var(--electric)">n8n Automation</span></div>
+        <div class="svc-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        </div>
+        <h3 class="svc-title">n8n Automation</h3>
+        <div class="svc-problem-label">The Problem</div>
+        <p class="svc-text">Manual, repetitive tasks drain staff time and introduce errors. Disconnected tools create data silos that slow decisions and frustrate teams.</p>
+        <div class="svc-items" role="list">
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>End-to-end workflow automation</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Business process automation</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Tool integration &amp; APIs</span>
+        </div>
+        <div class="svc-outcome">→ Save 20+ hours per week per team</div>
+        <a href="#contact" class="svc-cta" aria-label="Automate your workflows">
+          Automate Now
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </article>
+
+      <!-- Technology Implementation -->
+      <article class="svc-card">
+        <div class="svc-num">04 <span style="font-size:0.7em;color:var(--electric)">Tech Implementation</span></div>
+        <div class="svc-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="svc-title">Technology Implementation</h3>
+        <div class="svc-problem-label">The Problem</div>
+        <p class="svc-text">New technology projects fail when rushed, poorly managed, or when teams aren't equipped to use what's been deployed. Adoption gaps waste investment.</p>
+        <div class="svc-items" role="list">
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>End-to-end project management</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Software configuration &amp; deployment</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>End-user training &amp; documentation</span>
+        </div>
+        <div class="svc-outcome">→ On-time delivery with full team adoption</div>
+        <a href="#contact" class="svc-cta" aria-label="Get technology implementation help">
+          Implement Solution
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </article>
+
+      <!-- Software Development -->
+      <article class="svc-card">
+        <div class="svc-num">05 <span style="font-size:0.7em;color:var(--electric)">Software Development</span></div>
+        <div class="svc-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h3 class="svc-title">Software Development</h3>
+        <div class="svc-problem-label">The Problem</div>
+        <p class="svc-text">Off-the-shelf software rarely fits your exact workflows. Generic solutions create costly workarounds and limit what your business can actually do.</p>
+        <div class="svc-items" role="list">
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Custom application development</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Database design &amp; optimization</span>
+          <span class="svc-item" role="listitem"><span class="svc-item-dot" aria-hidden="true"></span>Operational efficiency tools</span>
+        </div>
+        <div class="svc-outcome">→ Software that fits your workflow perfectly</div>
+        <a href="#contact" class="svc-cta" aria-label="Build custom software">
+          Build Custom Solution
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================
+     ABOUT
+     ======================================= -->
+<section id="about" class="section section-alt" aria-labelledby="about-heading">
+  <div class="wrap">
+    <div class="about-grid">
+      <!-- Visual -->
+      <div class="about-visual reveal-left">
+        <div class="about-frame" aria-hidden="true">
+          <div class="about-initials" aria-hidden="true">SM</div>
+          <div class="about-badge">
+            <div class="about-badge-t">AWS Certified</div>
+            <div class="about-badge-v">Solutions Architect</div>
+          </div>
+        </div>
+        <div class="about-deco-br" aria-hidden="true"></div>
+        <div class="about-deco-bl" aria-hidden="true">
+          <div class="about-cert-card">
+            <span class="cert-dot" aria-hidden="true"></span>
+            <div>
+              <div class="cert-t">Certified</div>
+              <div class="cert-v">n8n Expert — 2024</div>
+            </div>
+          </div>
+          <div class="about-cert-card">
+            <span class="cert-dot" aria-hidden="true"></span>
+            <div>
+              <div class="cert-t">Certified</div>
+              <div class="cert-v">AWS Solutions Architect — 2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="about-text">
+        <div class="label reveal">Who I Am</div>
+        <h2 id="about-heading" class="headline reveal delay-1" style="font-size:clamp(2.5rem,5vw,5rem)">
+          Precision<br>Engineering<br>for SMEs.
+        </h2>
+        <div class="reveal delay-2">
+          <p class="subtext">I'm <strong>Samson Musyoka</strong> — a Cloud Engineer and ICT Consultant with deep expertise in helping SMEs and startups modernize their technology and operate more efficiently.</p>
+          <p class="subtext">With a solid foundation in <strong>ICT</strong>, hands-on <strong>AWS cloud architecture</strong>, and certified expertise in <strong>n8n workflow automation</strong>, I bridge the gap between complex technical challenges and practical, scalable business solutions.</p>
+          <p class="subtext">My focus is simple: understand your business deeply, engineer the right solution, and implement it with precision — so you can grow without technology holding you back.</p>
+        </div>
+        <div class="about-skills-grid reveal delay-3" role="list" aria-label="Technical skills">
+          <span class="skill-cell" role="listitem">AWS Cloud Architecture</span>
+          <span class="skill-cell" role="listitem">n8n Workflow Automation</span>
+          <span class="skill-cell" role="listitem">Cloud Migration</span>
+          <span class="skill-cell" role="listitem">IT Infrastructure</span>
+          <span class="skill-cell" role="listitem">ICT Strategy & Consulting</span>
+          <span class="skill-cell" role="listitem">Software Development</span>
+          <span class="skill-cell" role="listitem">Database Design</span>
+          <span class="skill-cell" role="listitem">Digital Transformation</span>
+        </div>
+        <div style="margin-top:2.5rem" class="reveal delay-4">
+          <a href="#contact" class="btn btn-primary">
+            <span>Work With Me</span>
+            <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================
+     WHY CHOOSE
+     ======================================= -->
+<section id="why" class="section" aria-labelledby="why-heading">
+  <div class="wrap">
+    <div class="why-layout">
+      <div class="why-left">
+        <div class="label reveal">Why Choose Me</div>
+        <h2 id="why-heading" class="headline reveal delay-1" style="font-size:clamp(2.8rem,5vw,5rem)">
+          The<br>Samson<br>Difference.
+        </h2>
+        <p class="subtext reveal delay-2" style="margin-top:1.5rem;margin-bottom:2.5rem">Five principles that drive every engagement — and why businesses choose me over larger consultancies.</p>
+        <a href="#contact" class="btn btn-primary reveal delay-3">
+          <span>Start a Project</span>
+          <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+      </div>
+      <div class="why-right reveal delay-2">
+        <div class="why-card" data-n="01">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <h3 class="why-title">Deep ICT Background</h3>
+          <p class="why-text">Built on genuine technical expertise — not surface-level certifications. I understand systems, networks, and software architecture from first principles.</p>
+        </div>
+        <div class="why-card" data-n="02">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <h3 class="why-title">Hands-On Implementation</h3>
+          <p class="why-text">I don't just advise — I build. Every recommendation is backed by the technical capability to implement it myself, end-to-end, without subcontracting.</p>
+        </div>
+        <div class="why-card" data-n="03">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3 class="why-title">Technical + Strategic</h3>
+          <p class="why-text">I combine engineering depth with business thinking. Solutions are designed not just to work technically but to serve your growth strategy.</p>
+        </div>
+        <div class="why-card" data-n="04">
+          <div class="why-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="why-title">Client-Focused Delivery</h3>
+          <p class="why-text">Transparent communication, clear milestones, and honest timelines. Your success is the only metric I measure my work against.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================
+     PROCESS
+     ======================================= -->
+<section id="process" class="section section-alt" aria-labelledby="process-heading">
+  <div class="wrap">
+    <div class="process-head">
+      <div>
+        <div class="label reveal">How It Works</div>
+        <h2 id="process-heading" class="headline reveal delay-1" style="font-size:clamp(2.8rem,5vw,5.5rem)">
+          From Problem<br>to Solution —<br>In 4 Steps.
+        </h2>
+      </div>
+      <div class="reveal delay-2">
+        <p class="subtext" style="max-width:440px">A structured, proven methodology that eliminates uncertainty and delivers reliable, measurable outcomes on every engagement.</p>
+      </div>
+    </div>
+
+    <div class="process-track">
+      <div class="process-step reveal">
+        <div class="step-top">
+          <div class="step-num-wrap" aria-hidden="true"><span class="step-num">01</span></div>
+        </div>
+        <h3 class="step-title">Assessment</h3>
+        <p class="step-text">Deep analysis of your current infrastructure, workflows, and business goals. I identify exact pain points, inefficiencies, and opportunities — before any solution is proposed.</p>
+      </div>
+      <div class="process-step reveal delay-1">
+        <div class="step-top">
+          <div class="step-num-wrap" aria-hidden="true"><span class="step-num">02</span></div>
+        </div>
+        <h3 class="step-title">Strategy</h3>
+        <p class="step-text">A tailored technology roadmap with clear deliverables, timelines, and cost projections. No guesswork, no overselling — just a plan that aligns your technology to your business goals.</p>
+      </div>
+      <div class="process-step reveal delay-2">
+        <div class="step-top">
+          <div class="step-num-wrap" aria-hidden="true"><span class="step-num">03</span></div>
+        </div>
+        <h3 class="step-title">Implementation</h3>
+        <p class="step-text">Precise, hands-on execution with rigorous testing and seamless rollout. Minimal disruption to your operations. Every deployment is verified against agreed outcomes before handover.</p>
+      </div>
+      <div class="process-step reveal delay-3">
+        <div class="step-top">
+          <div class="step-num-wrap" aria-hidden="true"><span class="step-num">04</span></div>
+        </div>
+        <h3 class="step-title">Optimize &amp; Support</h3>
+        <p class="step-text">Post-launch monitoring, performance tuning, team training, and ongoing support. I don't disappear after delivery — I stay engaged to ensure lasting results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================
+     TESTIMONIALS
+     ======================================= -->
+<section id="testimonials" class="section" aria-labelledby="testimonials-heading">
+  <div class="wrap">
+    <div class="testi-header">
+      <div class="label reveal">Client Feedback</div>
+      <h2 id="testimonials-heading" class="headline reveal delay-1" style="font-size:clamp(2.5rem,5vw,5rem);max-width:700px">
+        What Clients Say About Working Together
+      </h2>
+    </div>
+
+    <div class="testi-grid reveal">
+      <blockquote class="testi-card">
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <div class="testi-stars" aria-label="5 stars">
+          <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+          <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+          <span class="star" aria-hidden="true">★</span>
+        </div>
+        <p class="testi-text">"Samson migrated our entire on-premise setup to AWS with zero downtime. Infrastructure costs dropped 52% in the first quarter. His technical depth and clear communication throughout the project were exceptional."</p>
+        <footer class="testi-author">
+          <div class="testi-avatar" aria-hidden="true">JK</div>
+          <div>
+            <cite class="testi-name" style="font-style:normal">James Kariuki</cite>
+            <div class="testi-role">CEO, Kariuki Logistics Ltd</div>
+          </div>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testi-card">
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <div class="testi-stars" aria-label="5 stars">
+          <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+          <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+          <span class="star" aria-hidden="true">★</span>
+        </div>
+        <p class="testi-text">"The n8n automation Samson built saves our team 25+ hours a week. What took a full day now runs overnight automatically. Genuinely transformative for a startup our size — and it keeps scaling as we grow."</p>
+        <footer class="testi-author">
+          <div class="testi-avatar" aria-hidden="true">AN</div>
+          <div>
+            <cite class="testi-name" style="font-style:normal">Amina Njeri</cite>
+            <div class="testi-role">Founder, TechBridge Africa</div>
+          </div>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testi-card">
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <div class="testi-stars" aria-label="5 stars">
+          <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+          <span class="star" aria-hidden="true">★</span><span class="star" aria-hidden="true">★</span>
+          <span class="star" aria-hidden="true">★</span>
+        </div>
+        <p class="testi-text">"Samson's ICT consulting gave us a digital transformation roadmap we could actually execute. He speaks business and technology equally well — which is rare and incredibly valuable for our leadership team."</p>
+        <footer class="testi-author">
+          <div class="testi-avatar" aria-hidden="true">DO</div>
+          <div>
+            <cite class="testi-name" style="font-style:normal">David Otieno</cite>
+            <div class="testi-role">CTO, Pesa Digital</div>
+          </div>
+        </footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================
+     BLOG
+     ======================================= -->
+<section id="blog" class="section section-alt" aria-labelledby="blog-heading">
+  <div class="wrap">
+    <div class="blog-header">
+      <div>
+        <div class="label reveal">Insights</div>
+        <h2 id="blog-heading" class="headline reveal delay-1" style="font-size:clamp(2.5rem,5vw,5rem)">Technical Blog</h2>
+      </div>
+      <a href="#blog" class="btn btn-ghost reveal delay-2">
+        <span>All Articles</span>
+        <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+
+    <div class="blog-grid reveal">
+      <article class="blog-card">
+        <div class="blog-img" aria-label="Cloud Migration illustration">
+          <div class="blog-img-gfx blog-img-gfx-1" aria-hidden="true"></div>
+          <div class="blog-img-icon" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta-row">
+            <span class="blog-cat">Cloud Migration</span>
+            <span class="blog-date">Jan 28, 2026</span>
+          </div>
+          <h3 class="blog-title">Complete Cloud Migration Guide for East African SMEs in 2026</h3>
+          <p class="blog-excerpt">A practical step-by-step playbook for moving your business to the cloud — covering planning, vendor selection, cost estimation, and the most common migration pitfalls to avoid.</p>
+          <div class="blog-footer">
+            <a href="#blog" class="blog-read" aria-label="Read cloud migration guide">
+              Read Article
+              <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+            <span class="blog-readtime">8 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-img" aria-label="n8n Automation illustration">
+          <div class="blog-img-gfx blog-img-gfx-2" aria-hidden="true"></div>
+          <div class="blog-img-icon" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta-row">
+            <span class="blog-cat">Automation</span>
+            <span class="blog-date">Jan 15, 2026</span>
+          </div>
+          <h3 class="blog-title">How n8n Automation Saved Our Client 25 Hours Per Week</h3>
+          <p class="blog-excerpt">A real case study on implementing business workflow automation with n8n — including the exact processes automated, tools integrated, and measurable results achieved in 30 days.</p>
+          <div class="blog-footer">
+            <a href="#blog" class="blog-read" aria-label="Read n8n automation case study">
+              Read Article
+              <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+            <span class="blog-readtime">6 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <div class="blog-img" aria-label="IT Infrastructure illustration">
+          <div class="blog-img-gfx blog-img-gfx-3" aria-hidden="true"></div>
+          <div class="blog-img-icon" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+        </div>
+        <div class="blog-body">
+          <div class="blog-meta-row">
+            <span class="blog-cat">IT Infrastructure</span>
+            <span class="blog-date">Jan 5, 2026</span>
+          </div>
+          <h3 class="blog-title">IT Infrastructure Best Practices for Rapidly Scaling Startups</h3>
+          <p class="blog-excerpt">The infrastructure decisions that will either enable or strangle your startup's growth. What to build, what to buy, and what to defer — with a framework for making the right call.</p>
+          <div class="blog-footer">
+            <a href="#blog" class="blog-read" aria-label="Read IT infrastructure best practices">
+              Read Article
+              <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+            <span class="blog-readtime">10 min read</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =======================================
+     CTA BAND
+     ======================================= -->
+<div class="cta-band" role="complementary" aria-label="Call to action">
+  <div class="wrap">
+    <div class="label reveal" style="justify-content:center">Ready to Scale</div>
+    <h2 class="headline cta-headline reveal delay-1" style="font-size:clamp(2.5rem,8vw,8rem)">
+      Let's Transform<br>Your <span class="electric">IT</span> Infrastructure
+    </h2>
+    <p class="subtext reveal delay-2">Join forward-thinking SMEs and startups who've modernized their technology, automated their operations, and built infrastructure that scales with their ambitions.</p>
+    <div class="cta-actions reveal delay-3">
+      <a href="#contact" class="btn btn-primary btn-lg">
+        <span>Request Free Consultation</span>
+        <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+      <a href="#services" class="btn btn-ghost btn-lg">
+        <span>Explore Services</span>
+        <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- =======================================
+     CONTACT
+     ======================================= -->
+<section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <div class="label reveal">Get In Touch</div>
+        <h2 id="contact-heading" class="headline reveal delay-1" style="font-size:clamp(2.5rem,4.5vw,4.5rem)">
+          Start Your<br>Project<br>Today.
+        </h2>
+        <p class="subtext reveal delay-2" style="margin:1.5rem 0 2.5rem">Request a free 30-minute consultation. I'll review your situation and tell you exactly what I'd recommend — no obligation, no sales pitch.</p>
+
+        <div class="contact-method reveal delay-2">
+          <div class="c-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <div>
+            <div class="c-label">WhatsApp</div>
+            <div class="c-val"><a href="https://wa.me/254705862683" target="_blank" rel="noopener noreferrer">+254 705 862 683</a></div>
+          </div>
+        </div>
+        <div class="contact-method reveal delay-3">
+          <div class="c-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <div>
+            <div class="c-label">LinkedIn</div>
+            <div class="c-val"><a href="https://www.linkedin.com/in/samson-musyoka-3772a8354/" target="_blank" rel="noopener noreferrer">Samson Musyoka</a></div>
+          </div>
+        </div>
+        <div class="contact-method reveal delay-4">
+          <div class="c-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l11.733 16h4.267l-11.733-16z"/><path d="M4 20l6.768-6.768m2.46-2.46l6.772-6.772"/></svg>
+          </div>
+          <div>
+            <div class="c-label">X (Twitter)</div>
+            <div class="c-val"><a href="https://x.com/skmusyoka_" target="_blank" rel="noopener noreferrer">@skmusyoka_</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal delay-2">
+        <div class="form-box">
+          <form id="contactForm" novalidate aria-label="Consultation request form">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="fname">First Name *</label>
+                <input type="text" id="fname" name="fname" class="form-input" placeholder="John" autocomplete="given-name" required>
+                <span class="form-error" id="fnameErr" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lname">Last Name *</label>
+                <input type="text" id="lname" name="lname" class="form-input" placeholder="Doe" autocomplete="family-name" required>
+                <span class="form-error" id="lnameErr" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Business Email *</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="you@company.com" autocomplete="email" required>
+              <span class="form-error" id="emailErr" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="company">Company / Organisation</label>
+              <input type="text" id="company" name="company" class="form-input" placeholder="Your company name" autocomplete="organization">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="service">Service of Interest *</label>
+              <select id="service" name="service" class="form-input" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option value="cloud-migration">Cloud Migration</option>
+                <option value="ict-consulting">ICT Consulting</option>
+                <option value="n8n-automation">n8n Automation</option>
+                <option value="tech-implementation">Technology Implementation</option>
+                <option value="software-dev">Software Development</option>
+                <option value="multiple">Multiple Services</option>
+              </select>
+              <span class="form-error" id="serviceErr" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Describe Your Project *</label>
+              <textarea id="message" name="message" class="form-input" rows="4" placeholder="What's the main challenge you're trying to solve? What are your goals?" required></textarea>
+              <span class="form-error" id="messageErr" role="alert" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg form-submit">
+              <span>Send Consultation Request</span>
+              <svg class="chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+            <div class="success-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3>Request Received</h3>
+            <p>I'll review your project and respond within 24 hours to schedule your free consultation.</p>
+            <button class="btn btn-ghost" onclick="resetForm()">
+              <span>Send Another Message</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- =======================================
+     FOOTER
+     ======================================= -->
+<footer role="contentinfo">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">
+          <div class="nav-logo-mark" aria-hidden="true">SM</div>
+          Samson Musyoka
+        </div>
+        <p class="footer-desc">Cloud Engineer &amp; ICT Consultant helping SMEs and startups across East Africa and globally migrate, automate, and scale their technology infrastructure.</p>
+        <div class="footer-socials" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/samson-musyoka-3772a8354/" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://x.com/skmusyoka_" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="X Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l11.733 16h4.267l-11.733-16z"/><path d="M4 20l6.768-6.768m2.46-2.46l6.772-6.772"/></svg>
+          </a>
+          <a href="https://wa.me/254705862683" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="WhatsApp">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <a href="#services" class="foot-link">Cloud Migration</a>
+        <a href="#services" class="foot-link">ICT Consulting</a>
+        <a href="#services" class="foot-link">n8n Automation</a>
+        <a href="#services" class="foot-link">Tech Implementation</a>
+        <a href="#services" class="foot-link">Software Development</a>
+      </div>
+      <div class="foot-col">
+        <h4>Navigate</h4>
+        <a href="#about"        class="foot-link">About</a>
+        <a href="#process"      class="foot-link">Process</a>
+        <a href="#testimonials" class="foot-link">Testimonials</a>
+        <a href="#blog"         class="foot-link">Blog</a>
+        <a href="#contact"      class="foot-link">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h4>Legal</h4>
+        <a href="#" class="foot-link">Privacy Policy</a>
+        <a href="#" class="foot-link">Terms of Service</a>
+        <h4 style="margin-top:1.5rem">Location</h4>
+        <span class="foot-link" style="cursor:default">Nairobi, Kenya</span>
+        <span class="foot-link" style="cursor:default">Available Globally</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; <span id="yr"></span> Samson Musyoka. All rights reserved.</span>
+      <span class="footer-copy">Cloud Engineer &amp; ICT Consultant · Kenya</span>
+    </div>
+  </div>
+</footer>
+
+<!-- =======================================
+     JAVASCRIPT
+     ======================================= -->
+<script>
+(function () {
+  'use strict';
+
+  /* ── Custom cursor ── */
+  const cur  = document.getElementById('cursor');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    cur.style.left  = mx + 'px';
+    cur.style.top   = my + 'px';
+  });
+
+  function lerpCursor() {
+    rx += (mx - rx) * 0.14;
+    ry += (my - ry) * 0.14;
+    ring.style.left = rx + 'px';
+    ring.style.top  = ry + 'px';
+    requestAnimationFrame(lerpCursor);
+  }
+  lerpCursor();
+
+  document.querySelectorAll('a, button, .svc-card, .why-card, .testi-card, .blog-card, input, textarea, select').forEach(el => {
+    el.addEventListener('mouseenter', () => { cur.classList.add('hovering'); ring.classList.add('hovering'); });
+    el.addEventListener('mouseleave', () => { cur.classList.remove('hovering'); ring.classList.remove('hovering'); });
+  });
+
+  /* ── Navbar scroll ── */
+  const nav = document.getElementById('nav');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 50);
+
+    // Active link
+    const secs = ['about','services','process','testimonials','blog','contact'];
+    let current = '';
+    secs.forEach(id => {
+      const el = document.getElementById(id);
+      if (el && window.scrollY >= el.offsetTop - 100) current = id;
+    });
+    navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+  }, { passive: true });
+
+  /* ── Mobile nav ── */
+  const burger    = document.getElementById('burger');
+  const mobileNav = document.getElementById('mobileNav');
+
+  burger.addEventListener('click', () => {
+    const open = burger.classList.toggle('open');
+    mobileNav.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    mobileNav.setAttribute('aria-hidden', !open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+
+  window.closeMobile = () => {
+    burger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+    mobileNav.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  };
+
+  /* ── Smooth scroll ── */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href').slice(1);
+      const target = document.getElementById(id);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  /* ── Scroll reveal ── */
+  const reveals = document.querySelectorAll('.reveal, .reveal-left');
+  const revObs = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('up'); revObs.unobserve(en.target); }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(el => revObs.observe(el));
+
+  /* ── Floating particles ── */
+  const canvas = document.querySelector('.hero-canvas');
+  if (canvas) {
+    for (let i = 0; i < 18; i++) {
+      const node = document.createElement('div');
+      node.classList.add('node');
+      node.style.cssText = `
+        left: ${Math.random() * 100}%;
+        top: ${100 + Math.random() * 30}%;
+        animation-duration: ${8 + Math.random() * 14}s;
+        animation-delay: ${Math.random() * 10}s;
+        width: ${3 + Math.random() * 5}px;
+        height: ${3 + Math.random() * 5}px;
+        opacity: 0;
+      `;
+      canvas.appendChild(node);
+    }
+  }
+
+  /* ── Counter animation for hero ── */
+  function animateCount(el, target, suffix = '') {
+    let cur = 0;
+    const step = target / 50;
+    const timer = setInterval(() => {
+      cur = Math.min(cur + step, target);
+      el.innerHTML = Math.floor(cur) + suffix;
+      if (cur >= target) clearInterval(timer);
+    }, 30);
+  }
+
+  /* ── Form validation ── */
+  const form    = document.getElementById('contactForm');
+  const success = document.getElementById('formSuccess');
+
+  const fields = [
+    { id: 'fname',   errId: 'fnameErr',   validate: v => v.trim() ? '' : 'First name is required' },
+    { id: 'lname',   errId: 'lnameErr',   validate: v => v.trim() ? '' : 'Last name is required' },
+    { id: 'email',   errId: 'emailErr',   validate: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Valid email address required' },
+    { id: 'service', errId: 'serviceErr', validate: v => v ? '' : 'Please select a service' },
+    { id: 'message', errId: 'messageErr', validate: v => v.trim().length >= 20 ? '' : 'Please provide at least 20 characters' }
+  ];
+
+  fields.forEach(f => {
+    const el = document.getElementById(f.id);
+    if (el) el.addEventListener('input', () => {
+      const err = f.validate(el.value);
+      document.getElementById(f.errId).textContent = '';
+      el.classList.toggle('error', !!err && el.value !== '');
+    });
+  });
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    let ok = true;
+    fields.forEach(f => {
+      const el  = document.getElementById(f.id);
+      const err = f.validate(el.value);
+      document.getElementById(f.errId).textContent = err;
+      el.classList.toggle('error', !!err);
+      if (err) ok = false;
+    });
+    if (ok) {
+      form.style.display = 'none';
+      success.style.display = 'block';
+      success.focus();
+    }
+  });
+
+  window.resetForm = () => {
+    form.reset();
+    form.style.display = 'block';
+    success.style.display = 'none';
+    fields.forEach(f => {
+      document.getElementById(f.errId).textContent = '';
+      document.getElementById(f.id).classList.remove('error');
+    });
+  };
+
+  /* ── Footer year ── */
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+})();
+</script>
+</body>
+</html>
